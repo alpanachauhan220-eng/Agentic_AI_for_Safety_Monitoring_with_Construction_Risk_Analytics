@@ -1,0 +1,9 @@
+fastapi==0.143.0
+uvicorn==0.54.0
+python-multipart==0.0.32
+pydantic==2.14.1
+SQLAlchemy==2.1.4
+pandas==3.1.1
+ultralytics==8.4.178
+langgraph==1.2.18
+reportlab==5.1.3

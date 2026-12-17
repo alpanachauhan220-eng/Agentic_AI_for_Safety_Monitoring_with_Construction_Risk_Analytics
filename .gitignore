@@ -1,0 +1,63 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Node dependencies
+node_modules/
+dist/
+dist-ssr/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Training outputs and datasets
+/runs/
+/datasets/
+
+# Temporary files
+*.tmp
+.DS_Store
+
+# Empty root-level databases
+/buildsafe.db
+/backend/buildsafe.db
+
+# Database backups
+frontend/backend/buildsafe_backup.db
+frontend/backend/buildsafe_before_*.db
+
+# BuildSafe private data and generated files
+frontend/backend/buildsafe.db
+frontend/backend/buildsafe_backup.db
+frontend/backend/buildsafe_before_*.db
+frontend/backend/uploads/
+frontend/backend/reports/
+frontend/backend/safetyfile_backup.py
+
+# Local backup copies
+frontend/src/App_backup.jsx
+frontend/src/App_backup.css
+frontend/src/App_before_deployment.jsx
+
+# Unused duplicate model files
+/backend/models/
+ /yolov8n.pt
+
+/yolov8n.pt
+
+/frontend/test_image.jpg
